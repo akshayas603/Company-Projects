@@ -1,0 +1,28 @@
+
+@import "./AdminLayout.css";
+
+.user-layout .app-sidebar {
+  background: #173b36;
+}
+
+.user-layout .brand-logo {
+  background: #159b79;
+}
+
+.user-layout .sidebar-link.active {
+  background: #159b79;
+}
+
+.user-layout .sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.user-layout .sidebar-user-avatar {
+  background: #d1fae5;
+  color: #08745b;
+}
+
+.user-layout .header-profile-avatar {
+  background: #d1fae5;
+  color: #08745b;
+}

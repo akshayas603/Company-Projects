@@ -1,0 +1,380 @@
+
+.access-history-page {
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+.access-history-page .page-heading {
+    margin-bottom: 24px;
+}
+
+.access-history-page .page-heading h1 {
+    font-size: 27px;
+    color: #172033;
+    margin-bottom: 7px;
+}
+
+.access-history-page .page-heading p {
+    color: #718096;
+    font-size: 14px;
+}
+
+/* Summary cards */
+
+.history-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.history-summary-card {
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    padding: 21px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 3px 12px rgba(20, 40, 80, 0.04);
+}
+
+.history-summary-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.total-icon {
+    color: #4968d9;
+    background: #edf1ff;
+}
+
+.allowed-icon {
+    color: #15966b;
+    background: #e8f8f1;
+}
+
+.denied-icon {
+    color: #dc4c4c;
+    background: #fff0f0;
+}
+
+.history-summary-card p {
+    font-size: 13px;
+    color: #718096;
+    margin-bottom: 5px;
+}
+
+.history-summary-card h2 {
+    font-size: 25px;
+    color: #172033;
+}
+
+/* Simulation card */
+
+.access-simulation-card,
+.history-table-card {
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    padding: 23px;
+    margin-bottom: 24px;
+    box-shadow: 0 3px 12px rgba(20, 40, 80, 0.04);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.simulation-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 10px;
+    background: #edf1ff;
+    color: #4968d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-heading h2,
+.history-table-header h2 {
+    font-size: 18px;
+    color: #172033;
+    margin-bottom: 5px;
+}
+
+.section-heading p,
+.history-table-header p {
+    color: #718096;
+    font-size: 13px;
+}
+
+.access-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: end;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #374151;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    height: 43px;
+    border: 1px solid #dce3ed;
+    border-radius: 7px;
+    padding: 0 12px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+}
+
+.form-group input:focus {
+    border-color: #536fe0;
+    box-shadow: 0 0 0 3px rgba(83, 111, 224, 0.1);
+}
+
+.simulate-button {
+    height: 43px;
+    padding: 0 19px;
+    border: none;
+    border-radius: 7px;
+    background: #4968d9;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.simulate-button:hover {
+    background: #3855c2;
+}
+
+.simulate-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.access-message {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    padding: 12px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.access-message.success {
+    color: #137b58;
+    background: #e9f8f1;
+}
+
+.access-message.error {
+    color: #c43d3d;
+    background: #fff0f0;
+}
+
+.simulation-note {
+    color: #8490a2;
+    font-size: 12px;
+    margin-top: 17px;
+}
+
+/* History table */
+
+.history-table-header {
+    margin-bottom: 20px;
+}
+
+.history-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.history-search {
+    width: min(400px, 100%);
+    height: 41px;
+    border: 1px solid #dce3ed;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 12px;
+    color: #8b96a7;
+}
+
+.history-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #374151;
+}
+
+.history-toolbar select {
+    min-width: 150px;
+    height: 41px;
+    padding: 0 11px;
+    border: 1px solid #dce3ed;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #374151;
+    outline: none;
+    font-size: 13px;
+}
+
+.history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.history-table {
+    width: 100%;
+    min-width: 1250px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.history-table th {
+    background: #f7f9fc;
+    color: #68758a;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 14px 13px;
+    white-space: nowrap;
+}
+
+.history-table td {
+    padding: 15px 13px;
+    border-bottom: 1px solid #edf0f5;
+    color: #475467;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.history-table tbody tr:hover {
+    background: #fafbfe;
+}
+
+.history-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 20px;
+    padding: 6px 9px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-allowed {
+    background: #e7f7ef;
+    color: #16845c;
+}
+
+.status-denied {
+    background: #fff0f0;
+    color: #d04444;
+}
+
+.history-empty {
+    text-align: center !important;
+    padding: 45px 15px !important;
+    color: #8792a4 !important;
+}
+
+.history-empty svg {
+    margin-bottom: 10px;
+}
+
+.history-empty h3 {
+    color: #374151;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.history-empty p {
+    font-size: 12px;
+}
+
+.history-footer {
+    padding-top: 16px;
+    color: #7b8798;
+    font-size: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+    .history-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .access-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .simulate-button {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .history-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .access-simulation-card,
+    .history-table-card {
+        padding: 16px;
+    }
+
+    .access-form {
+        grid-template-columns: 1fr;
+    }
+
+    .simulate-button {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .history-toolbar {
+        flex-direction: column;
+    }
+
+    .history-search,
+    .history-toolbar select {
+        width: 100%;
+    }
+
+    .access-history-page .page-heading h1 {
+        font-size: 23px;
+    }
+}
